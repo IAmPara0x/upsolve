@@ -1,0 +1,17 @@
+# Compiled binary (built with `go build -o upsolve ./cmd/upsolve`)
+/upsolve
+*.exe
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local data dumps used while iterating
+/data.json
+/*.local.json
